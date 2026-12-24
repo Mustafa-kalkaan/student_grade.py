@@ -1,6 +1,6 @@
-# Student Exam & Transcript System - Mapping Design to Code & HTTP API
+# Student Exam & Transcript System - Mapping Design to Code, HTTP API & GUI
 
-This repository contains a Python Object-Oriented Programming (OOP) implementation mapped from a **Student - Exam UML Class Diagram**, extended with a RESTful HTTP API using Python's built-in `http.server` module.
+This repository contains a Python Object-Oriented Programming (OOP) implementation mapped from a **Student - Exam UML Class Diagram**, extended with a RESTful HTTP API (`http.server`) and a desktop GUI (`tkinter`).
 
 ## UML Class Diagram
 
@@ -24,6 +24,7 @@ This repository contains a Python Object-Oriented Programming (OOP) implementati
 
 * **`student_grade.py`**: Contains the base `Student` and `Exam` classes along with an example console transcript calculation.
 * **`student_api.py`**: Implements a lightweight HTTP API server (`127.0.0.1:8000`) supporting `GET`, `POST`, `PUT`, and `DELETE` methods for managing students and their exam scores.
+* **`student_gui.py`**: Implements a desktop GUI using Python's built-in `tkinter` module for adding, updating, and deleting students and exams, with a color-coded results table and live transcript preview.
 
 ## API Endpoints
 
@@ -39,5 +40,12 @@ This repository contains a Python Object-Oriented Programming (OOP) implementati
 ## How to Run
 
 ```bash
+# Run console example
+python student_grade.py
+
+# Run HTTP API server
 python student_api.py
+
+# Run desktop GUI
+python student_gui.py
 ```
